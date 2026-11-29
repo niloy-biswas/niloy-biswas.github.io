@@ -132,7 +132,9 @@ h2.section-title {
   color: var(--ink-faint);
 }
 
-.role { margin-top: .4rem; break-inside: avoid; }
+/* A role may split across pages (avoids a big gap at the foot of page 1), but its title stays with the first bullet and no bullet splits. */
+.role { margin-top: .4rem; }
+.role-row { break-after: avoid-page; }
 .role + .role { margin-top: .5rem; }
 .role-row {
   display: flex;
@@ -156,6 +158,7 @@ ul.bullets {
   padding-left: 1.05rem;
 }
 ul.bullets li {
+  break-inside: avoid;
   line-height: 1.4;
   font-size: .82rem;
   color: var(--ink);
