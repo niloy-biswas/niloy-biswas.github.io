@@ -67,7 +67,8 @@
         </div>
         <ul class="bullets">
           <li>Co-owned the AI architecture for <a class="inline-link" href="https://niloy.tech/projects/tenten/" target="_blank" rel="noopener">TenTen</a>, Bangladesh's first AI learning ecosystem. Built multi-model AI agents applying RAG, hybrid vector search, and automated workflows using LangGraph, n8n (incorporating OpenAI, Gemini, and Hugging Face) to serve high-volume student queries.</li>
-          <li>Developed a custom Python-based ETL pipeline to seamlessly extract, transform, and migrate data from MongoDB and PostgreSQL into BigQuery, resolving previous integration limitations encountered with Airbyte.</li>
+          <li>Designed and built a Python ETL platform that replaced Airbyte in four weeks. Moved 25+ production databases (MongoDB, PostgreSQL, MySQL, ClickHouse) and 220M+ rows into BigQuery and Postgres; it now syncs <b>50M+</b> rows a day and cut hosting costs by about <b>$4.5K</b> a year.</li>
+          <li>Built incremental watermark sync with per-chunk checkpoints, so a failed run resumes where it stopped. Each connection runs as its own Kubernetes CronJob with retries and Slack alerts, and a FastAPI and Next.js admin lets the team add a source without code.</li>
         </ul>
       </div>
 
@@ -91,7 +92,6 @@
         <ul class="bullets">
           <li>Processed datasets and conducted feature analysis; designed <b>50+</b> dashboards using Data Studio and BigQuery, streamlining data visualization and decision-making throughout the company.</li>
           <li>Analyzed and identified reasons for failed transactions, leading to a remarkable reduction of <b>76%</b> in monthly failed transactions (from 55,000 to 13,000), resulting in a substantial decrease in lost revenue by <b>61%</b>, from <b>$65.33 million</b> to <b>$25.17 million</b>.</li>
-          <li>Conducted process automation and query optimization using GCP, reducing data processing times by <b>40%</b> and lowering costs by <b>70%</b>.</li>
         </ul>
       </div>
     </div>
@@ -203,7 +203,7 @@
     </div>
     <div class="skill-row">
       <span class="skill-label">Data Warehousing &amp; ETL</span>
-      <span class="skill-list">GCP, Airbyte</span>
+      <span class="skill-list">GCP, Airbyte, custom Python ETL (FastAPI, Kubernetes CronJobs)</span>
     </div>
     <div class="skill-row">
       <span class="skill-label">AI Agents &amp; Orchestration</span>

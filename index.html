@@ -796,10 +796,8 @@
                                             search, using LangGraph, n8n,
                                             and Dify to operationalize LLMs like ChatGPT, Gemini, and open-source models
                                             from Hugging Face.</li>
-                                        <li>Developed a custom Python-based ETL pipeline to seamlessly extract, transform,
-                                            and migrate data from
-                                            MongoDB and PostgreSQL into BigQuery, resolving previous integration limitations
-                                            encountered with Airbyte.</li>
+                                        <li>Designed and built a Python ETL platform that replaced Airbyte in four weeks. Moved 25+ production databases (MongoDB, PostgreSQL, MySQL, ClickHouse) and 220M+ rows into BigQuery and Postgres; it now syncs 50M+ rows a day and cut hosting costs by about $4.5K a year.</li>
+                                        <li>Built incremental watermark sync with per-chunk checkpoints, so a failed run resumes where it stopped. Each connection runs as its own Kubernetes CronJob with retries and Slack alerts, and a FastAPI and Next.js admin lets the team add a source without code.</li>
                                     </ul>
 
                                     <br>
@@ -833,8 +831,6 @@
                                     <div class="mh-eduyear">July 2022 - Dec 2022</div>
 
                                     <ul>
-                                        <li>Conducted process automation and query optimization using GCP, reducing data
-                                            processing times by 40% and lowering costs by 70%.</li>
                                         <li>Analyzed and identified reasons for failed transactions, leading to a remarkable
                                             reduction of 76% in monthly failed transactions (from 55,000 to 13,000),
                                             resulting in a substantial decrease in lost revenue by 61%, from $65.33 million
@@ -850,7 +846,7 @@
                                     </ul>
 
                                     <p> <br> <b>Tools & Technology used</b> - Python, Google BigQuery, SQL, Google Data
-                                        Studio, Airbyte</p>
+                                        Studio, Airbyte, Kubernetes, FastAPI</p>
 
                                     <div class="image-container">
                                         <div class="expand-button">

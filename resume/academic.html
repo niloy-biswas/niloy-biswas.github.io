@@ -80,7 +80,7 @@
         <ul class="bullets">
           <li>Led the system design of <a class="inline-link" href="https://niloy.tech/projects/tenten/" target="_blank" rel="noopener">TenTen</a>, Bangladesh's first AI learning ecosystem, within a three-engineer core team: the initial architecture, the n8n agent workflows, and the RAG pipeline (hybrid vector search, LangGraph orchestration; OpenAI, Gemini and open-source Hugging Face models). Since the Nov 2025 launch: 400K+ messages answered, 500+ daily active learners, used by 51%+ of paid users.</li>
           <li>Runs TenTen&rsquo;s production evaluation in Opik (LLM judge, 304K+ responses scored). Against 12.7K student reactions, dislikes fell from 27% at judge score 2 to 7% at score 10, but per response the signals barely agreed: &kappa; = 0.09 between the judge&rsquo;s correct/incorrect verdict and like/dislike, AUC = 0.60 for the 0-10 score.</li>
-          <li>Built an incremental Python ETL service, modelled on Airbyte, that syncs the company&rsquo;s MongoDB production databases into BigQuery on Kubernetes schedules. It checkpoints after every chunk, so a crashed run resumes where it stopped.</li>
+          <li>Designed and built the Python ETL platform that replaced Airbyte: it syncs about 200 tables from 25+ production databases (six source types) into BigQuery, with incremental watermarks and per-chunk checkpoints so a failed run resumes where it stopped.</li>
         </ul>
       </div>
 
@@ -104,7 +104,6 @@
         <ul class="bullets">
           <li>Conducted exploratory data analysis and feature engineering on large-scale transactional datasets; built <b>50+</b> analytical dashboards (Data Studio, BigQuery) for decision support.</li>
           <li>Traced the root causes of payment-transaction failures; the fixes that followed cut monthly failed transactions by <b>76%</b> (55,000 &rarr; 13,000).</li>
-          <li>Optimized SQL query performance and automated ETL workflows on GCP, reducing pipeline latency by <b>40%</b>.</li>
         </ul>
       </div>
     </div>
