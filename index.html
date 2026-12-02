@@ -796,8 +796,8 @@
                                             search, using LangGraph, n8n,
                                             and Dify to operationalize LLMs like ChatGPT, Gemini, and open-source models
                                             from Hugging Face.</li>
-                                        <li>Designed and built a Python ETL platform that replaced Airbyte in four weeks. Moved 25+ production databases (MongoDB, PostgreSQL, MySQL, ClickHouse) and 220M+ rows into BigQuery and Postgres; it now syncs 50M+ rows a day and cut hosting costs by about $4.5K a year.</li>
-                                        <li>Built incremental watermark sync with per-chunk checkpoints, so a failed run resumes where it stopped. Each connection runs as its own Kubernetes CronJob with retries and Slack alerts, and a FastAPI and Next.js admin lets the team add a source without code.</li>
+                                        <li>Designed and built a Python ETL platform that replaced Airbyte in four weeks, moving 25+ production databases (MongoDB, PostgreSQL, MySQL, ClickHouse) and 220M+ rows into BigQuery and Postgres. It now syncs 50M+ rows a day. Shut down the Airbyte servers after five days of clean runs, cutting about $370 a month in hosting.</li>
+                                        <li>Built incremental watermark sync with per-chunk checkpoints, so a failed run resumes where it stopped. Each connection runs as a Kubernetes CronJob with Slack alerts, and a FastAPI and Next.js admin adds sources without code.</li>
                                     </ul>
 
                                     <br>
